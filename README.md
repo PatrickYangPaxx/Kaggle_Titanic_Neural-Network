@@ -6,3 +6,5 @@ I have been looking for a neural network solution for Titanic, with a high accur
 This one scored 0.77272, with 3 dense layers and 48,101 parameters
 
 It is very naive and simple, I am trying to improve it
+
+Inspired by Aurelien Geron the GREAT and his legendary book "Hands-On Machine Learning with Scikit-Learn, Keras & Tensorflow"
